@@ -1,0 +1,16 @@
+.env
+CEFALA1*
+CFPB_EMB
+Figures
+Biblioteca
+Figuras
+LIXO_sintetizado
+speechbrain_models
+temp_dir
+.spyproject
+T00*
+*.txt
+*.csv
+Base_de_Dados.zip
+Embedding/
+__pycache__/
